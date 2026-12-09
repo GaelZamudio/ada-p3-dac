@@ -58,20 +58,3 @@ python run.py build
 ```
 
 Se compila con `-std=c++17 -O2 -Wall -Wextra`; en Windows se enlazan estáticamente las dependencias del runtime y se usa PSAPI para memoria. No se ejecutan los benchmarks con sanitizadores ni en modo debug.
-
-## Archivos y entrega
-
-| Archivo | Función |
-|---|---|
-| `src/algorithms.py` | Algoritmos Python comentados |
-| `src/worker.py` | Datos reproducibles y medición aislada Python |
-| `src/benchmark.cpp` | Implementaciones, pruebas y medición C++ |
-| `tests/test_algorithms.py` | Pruebas contra referencias independientes |
-| `run.py` | Compilación, pruebas y ejecución del experimento |
-| `scripts/report.py` | Reporte, tablas y gráficas |
-| `docs/ENUNCIADO.md` | Requisitos originales y correspondencia |
-| `docs/CAPTURAS.md` | Guía de capturas y cierre del reporte |
-
-Después de ejecutar el perfil completo, toma las capturas indicadas, colócalas en la carpeta de la corrida y regenera el reporte. Comparte **la carpeta completa de esa corrida**, porque el Markdown referencia gráficas y capturas por rutas relativas. No entregues solo el Markdown ni uses el reporte smoke como resultado final.
-
-No se inventan fallos, mediciones ni capturas. Se usó asistencia de IA para preparar el proyecto; revisa y comprende los algoritmos y el análisis antes de entregar. La subida a GitHub es opcional y no se ha configurado un remoto.
