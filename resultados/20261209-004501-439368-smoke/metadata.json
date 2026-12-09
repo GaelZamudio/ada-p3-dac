@@ -1,0 +1,40 @@
+{
+  "profile": "smoke",
+  "created": "2026-12-09T00:45:01.440413-06:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.2.4",
+  "cpu_count": 16,
+  "arguments": {
+    "action": "bench",
+    "profile": "smoke",
+    "language": "both",
+    "problem": "all",
+    "repeats": 1,
+    "seed": 42,
+    "cutoff": 32,
+    "timeout": 900
+  },
+  "sizes_quickselect": [
+    1000,
+    10000
+  ],
+  "sizes_matrix": [
+    16,
+    64
+  ],
+  "compiler": "g++.exe (Rev2, Built by MSYS2 project) 13.2.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "command": [
+    "C:/msys64/mingw64/bin/g++.exe",
+    "-std=c++17",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "C:\\Users\\Gael\\OneDrive\\Escritorio\\ada-p3-dac\\src\\benchmark.cpp",
+    "-o",
+    "C:\\Users\\Gael\\OneDrive\\Escritorio\\ada-p3-dac\\build\\benchmark.exe",
+    "-static",
+    "-lpsapi"
+  ]
+}
